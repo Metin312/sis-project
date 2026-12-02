@@ -66,3 +66,9 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
