@@ -5,6 +5,6 @@ project(StudentInformationSystem)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(sis src/main.cpp)
+add_executable(sis src/main.cpp src/Student.cpp)
 
 target_include_directories(sis PRIVATE include)
